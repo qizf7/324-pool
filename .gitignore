@@ -1,0 +1,6 @@
+.playwright-cli/
+project.private.config.json
+.DS_Store
+
+.tools/
+.runtime/
